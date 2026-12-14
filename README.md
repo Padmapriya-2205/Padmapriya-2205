@@ -201,7 +201,7 @@ I enjoy developing end-to-end features, designing reliable backend services, and
 <a href="mailto:venkadeshpadmapriya@gmail.com?subject=Hello%20Padmapriya">
   <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
-<a href="tel:+916369678187">
+<a>
   <img src="https://img.shields.io/badge/Phone-F8BBD0?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/>
 </a>
 
