@@ -64,6 +64,7 @@ I enjoy developing end-to-end features, designing reliable backend services, and
 
 
 **Areas of Interest**
+- Translating requirements into solutions, from design through deployment
 - Backend Engineering
 - Full Stack Development
 - REST API Design & Development
