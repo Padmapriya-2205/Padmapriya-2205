@@ -22,7 +22,15 @@
 <h3 align="center">
   Full Stack Developer | Backend Engineer | Bengaluru, India
 </h3>
-
+<p align="center">
+  <a href="mailto:venkadeshpadmapriya@gmail.com">
+    📧 venkadeshpadmapriya@gmail.com
+  </a>
+  &nbsp; | &nbsp;
+  <a href="tel:+916369678187">
+    📱 +91 63696 78187
+  </a>
+</p>
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=3+Years+of+Software+Development;Building+Scalable+Backend+Systems;Node.js+%7C+TypeScript+%7C+React.js;Turning+Ideas+Into+Working+Solutions" alt="Typing animation"/>
 </p>
@@ -190,8 +198,11 @@ I enjoy developing end-to-end features, designing reliable backend services, and
   <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:venkadeshpadmapriya@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:venkadeshpadmapriya@gmail.com?subject=Hello%20Padmapriya">
+  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="tel:+916369678187">
+  <img src="https://img.shields.io/badge/Phone-F8BBD0?style=for-the-badge&logo=phone&logoColor=white" alt="Phone"/>
 </a>
 
 </p>
