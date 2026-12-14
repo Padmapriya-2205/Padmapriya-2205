@@ -1,257 +1,213 @@
+
 <!-- =====================================================
-     GITHUB PROFILE README
-     Replace all placeholders with your information.
-     Repository name must match your GitHub username.
+     PADMAPRIYA VENKADESH | GITHUB PROFILE
+     GitHub Username: Padmapriya-2205
+     Upload your photo to: assets/profile.jpg
 ====================================================== -->
 
-<!-- ==================== BANNER ==================== -->
+<!-- ================= HEADER BANNER ================= -->
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Welcome%20to%20My%20GitHub&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="GitHub banner"/>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Padmapriya%20Venkadesh&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Padmapriya%20Venkadesh&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header"/>
 </picture>
 
-<!-- ==================== INTRO ==================== -->
+<!-- ================= INTRODUCTION ================= -->
 
-<h1 align="center">
-  Hey there, I'm [YOUR_NAME] 👋
-</h1>
+<h1 align="center">Hey there, I'm Padmapriya 👋</h1>
 
 <h3 align="center">
-  [YOUR_PROFESSION] | [YOUR_SPECIALIZATION] | [YOUR_LOCATION]
+  Full Stack Developer | Backend Engineer | Bengaluru, India
 </h3>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Building+scalable+solutions;Turning+ideas+into+reality;Always+learning+and+growing+%F0%9F%8C%B8" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=3+Years+of+Software+Development;Building+Scalable+Backend+Systems;Node.js+%7C+TypeScript+%7C+React.js;Turning+Ideas+Into+Working+Solutions" alt="Typing animation"/>
 </p>
 
-<!-- ==================== PROFILE BADGES ==================== -->
-
 <p align="center">
-  <img src="https://img.shields.io/github/followers/[YOUR_USERNAME]?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/[YOUR_USERNAME]?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1B27" alt="GitHub Stars"/>
-  <img src="https://komarev.com/ghpvc/?username=[YOUR_USERNAME]&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Padmapriya-2205&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/Padmapriya-2205?label=Followers&style=for-the-badge&color=F8BBD0"/>
+  <img src="https://img.shields.io/github/stars/Padmapriya-2205?label=Stars&style=for-the-badge&color=FF69B4"/>
 </p>
 
 <br/>
 
-<!-- ==================== ABOUT ME ==================== -->
+<!-- ================= ABOUT ME ================= -->
 
 <h2 align="center">🌸 About Me</h2>
 
-<table align="center" width="100%" border="0">
-  <tr>
-    <td width="65%" valign="middle">
-      <h3>✨ A little about me</h3>
-      <p>
-        I'm <b>[YOUR_NAME]</b>, a passionate
-        <b>[YOUR_PROFESSION]</b> who enjoys building meaningful,
-        scalable, and impactful digital experiences.
-      </p>
-      <ul>
-        <li>💻 Currently working on <b>[CURRENT_PROJECT]</b></li>
-        <li>🌱 Currently learning <b>[CURRENTLY_LEARNING]</b></li>
-        <li>🚀 Interested in <b>[YOUR_INTERESTS]</b></li>
-        <li>💡 Passionate about <b>[YOUR_PASSION]</b></li>
-        <li>🎯 Goal: <b>[YOUR_GOAL]</b></li>
-        <li>💬 Ask me about <b>[YOUR_EXPERTISE]</b></li>
-        <li>📫 Reach me at <b>[YOUR_EMAIL]</b></li>
-      </ul>
-      <p>
-        <i>"Great things are built one line of code at a time."</i>
-      </p>
-    </td>
-    <td width="35%" align="center" valign="middle">
-      <img
-        src="[YOUR_IMAGE_URL]"
-        width="250"
-        alt="About me illustration"
-        style="border-radius: 15px;"
-      />
-    </td>
-  </tr>
+<table align="center" width="100%">
+<tr>
+<td width="65%" valign="middle">
+
+I'm **Padmapriya Venkadesh**, a Full Stack Developer with **around 3 years of professional experience** building web applications across IoT monitoring, analytics, and e-commerce platforms.
+
+I enjoy developing end-to-end features, designing reliable backend services, and building applications that solve real-world problems.
+
+- 💻 3 years of software development experience.
+- ⚙️ Backend-focused development with Node.js and TypeScript.
+- 🌐 Frontend development using React.js and Vite.js.
+- 🏗️ Experience with microservices and Monolithic Architecture.
+- 🔔 Built IoT notification and analytics solutions.
+- 🛒 Developed subscription Module in E-commerce .
+
+
+**Areas of Interest**
+- Backend Engineering
+- Full Stack Development
+- REST API Design & Development
+- Database Design & Optimization
+- Event-Driven Architecture
+
+  
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img src="./assets/PADMAPRIYA_PASSPORT.png"
+     width="220"
+     alt="Padmapriya V"
+     style="border-radius: 15px;"/>
+
+</td>
+</tr>
 </table>
 
 <br/>
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ================= TECH STACK ================= -->
 
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
+<h2 align="center">🛠️ Tech Stack & Technologies</h2>
+
+<h3 align="center">Languages</h3>
 
 <p align="center">
-  <i>Technologies and tools I use to bring ideas to life.</i>
+  <img src="https://skillicons.dev/icons?i=js,ts,java"/>
+</p>
+
+<h3 align="center">Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express"/>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=[SKILL_ICONS_ROW_1]&theme=light" alt="Tech Stack"/>
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white"/>
+</p>
+
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,vite,html,css"/>
+</p>
+
+<h3 align="center">Databases & ORM</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis"/>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=[SKILL_ICONS_ROW_2]&theme=light" alt="Additional Tech Stack"/>
+  <img src="https://img.shields.io/badge/Neo4j-Graph%20Database-008CC1?style=for-the-badge&logo=neo4j&logoColor=white"/>
+  <img src="https://img.shields.io/badge/InfluxDB-Time%20Series-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Drizzle%20ORM-TypeScript-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black"/>
 </p>
 
+<h3 align="center">Messaging & Workflow</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/[ADDITIONAL_SKILL]-EF93C4?style=for-the-badge&logo=[LOGO_SLUG]&logoColor=white" alt="Additional Skill"/>
+  <img src="https://img.shields.io/badge/RabbitMQ-Messaging-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kafka-Event%20Streaming-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
+  <img src="https://img.shields.io/badge/BullMQ-Background%20Jobs-EF93C4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Temporal-Workflows-000000?style=for-the-badge"/>
 </p>
 
-<br/>
-
-<!-- ==================== GITHUB STATISTICS ==================== -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
+<h3 align="center">Tools & Testing</h3>
 
 <p align="center">
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=[YOUR_USERNAME]&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=808080&ring_color=EF93C4"
-    alt="GitHub Stats"
-  />
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_USERNAME]&layout=compact&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=808080"
-    alt="Top Languages"
-  />
+  <img src="https://skillicons.dev/icons?i=docker,git,gitlab,postman,jest"/>
 </p>
 
-<br/>
-
-<!-- ==================== GITHUB STREAK ==================== -->
-
-<h2 align="center">🔥 Contribution Streak</h2>
+<h3 align="center">Architecture & Concepts</h3>
 
 <p align="center">
-  <img
-    width="75%"
-    src="https://streak-stats.demolab.com?user=[YOUR_USERNAME]&theme=transparent&hide_border=true&ring=EF93C4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=808080&currStreakNum=FF69B4&sideNums=EF93C4"
-    alt="GitHub Streak Stats"
-  />
-</p>
-
-<br/>
-
-<!-- ==================== ACTIVITY GRAPH ==================== -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <a href="https://github.com/[YOUR_USERNAME]">
-    <img
-      width="95%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=[YOUR_USERNAME]&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true"
-      alt="GitHub Activity Graph"
-    />
-  </a>
+  <img src="https://img.shields.io/badge/Microservices-EF93C4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Monolithic%20Architecture-F8BBD0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Multi--Tenant%20Systems-FF69B4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/JWT%20Authentication-EF93C4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST%20API%20Design-F8BBD0?style=for-the-badge"/>
 </p>
 
 <br/>
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ================= EXPERIENCE ================= -->
 
-<h2 align="center">🐍 Watch My Contributions Get Eaten!</h2>
+<h2 align="center">💼 Professional Experience</h2>
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/[YOUR_USERNAME]/[YOUR_USERNAME]/output/github-contribution-grid-snake.svg"
-    alt="Contribution Snake Animation"
-  />
-</p>
+<h3>🚀 Backend Engineer — Hash8 Pvt. Ltd.</h3>
 
-<!--
-=========================================================
-GITHUB ACTION SETUP FOR CONTRIBUTION SNAKE
+**Aug 2023 – Mar 2026 | AssetIQ IoT Platform**
 
-1. Create a folder: .github/workflows/
-2. Create a file: snake.yml
-3. Paste the workflow below.
-4. Enable GitHub Actions in repository settings.
-5. Run the workflow manually or wait for its schedule.
+**Tech Stack:** Node.js, TypeScript, NestJS, PostgreSQL, Neo4j, InfluxDB, Redis, Temporal
 
-=========================================================
+- Developed backend services for a multi-tenant IoT monitoring and analytics platform.
+- Worked on device analytics, notification management, and granular access control.
+- Developed notification analytics for SMS, Email, and Web Push.
+- Optimized InfluxDB analytics queries, reducing load time from 15–20 seconds to 2–3 seconds.
+- Implemented Temporal workflows with retries and failure handling.
+- Integrated notification providers including Twilio, Mailgun, and Courier.
 
-name: Generate Contribution Snake
+<h3>🛒 Associate Software Developer — Abhar Technologies</h3>
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
+**Mar 2026 – Jun 2026 | ZipShoppe E-commerce Platform**
 
-permissions:
-  contents: write
+**Tech Stack:** Node.js, TypeScript, Fastify, React.js, Vite.js, PostgreSQL, Drizzle ORM, Redis, BullMQ, Kafka
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push Snake Animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-=========================================================
--->
+- Worked on a local-commerce platform connecting customers with local vendors.
+- Designed and implemented the subscription and recurring order module.
+- Developed scheduled payments, pause/cancellation flows, and delivery scheduling.
+- Contributed to frontend UI development and backend implementation.
+- Participated in requirement clarification, solution design, testing, and feature delivery.
 
 <br/>
 
-<!-- ==================== CONNECT WITH ME ==================== -->
 
-<h2 align="center">💌 Let's Connect!</h2>
+<!-- ================= CONNECT ================= -->
+
+<h2 align="center">💌 Let's Connect</h2>
 
 <p align="center">
-  <i>Have an idea, opportunity, or just want to say hello?</i>
+  I'm always open to connecting with developers, discussing ideas,
+  and exploring interesting opportunities.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/[YOUR_LINKEDIN_USERNAME]/">
-    <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://x.com/[YOUR_X_USERNAME]">
-    <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-  </a>
-  <a href="https://www.instagram.com/[YOUR_INSTAGRAM_USERNAME]/">
-    <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-    <img src="https://img.shields.io/badge/TikTok-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-  </a>
-  <a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-    <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-  </a>
-  <a href="mailto:[YOUR_EMAIL]">
-    <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+
+<a href="https://www.linkedin.com/in/padmapriya-venkadesh-03271b246/">
+  <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:venkadeshpadmapriya@gmail.com">
+  <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </p>
 
 <br/>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ================= FOOTER ================= -->
 
 <p align="center">
-  <b>✨ Thanks for visiting my profile! ✨</b>
+  <b>✨ Thanks for visiting my GitHub profile! ✨</b>
   <br/>
-  <i>Keep creating. Keep learning. Keep growing. 🌷</i>
+  <i>Building, learning, and growing — one commit at a time. 🌸</i>
 </p>
 
 <p align="center">
-  <img
+  <img width="100%"
     src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer"
-    width="100%"
-    alt="Pink waving footer"
-  />
+    alt="Pink waving footer"/>
 </p>
-
-<!-- Made with 💗 and lots of code -->
