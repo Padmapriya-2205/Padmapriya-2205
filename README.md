@@ -67,7 +67,7 @@ I enjoy developing end-to-end features, designing reliable backend services, and
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/PADMAPRIYA_PASSPORT.png"
+<img src="./PADMAPRIYA_PASSPORT.png"
      width="220"
      alt="Padmapriya V"
      style="border-radius: 15px;"/>
