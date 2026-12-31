@@ -23,6 +23,11 @@
   Full Stack Developer | Backend Engineer | Bengaluru, India
 </h3>
 <p align="center">
+  <a href="https://padmapriya-2205.github.io/padmapriya-portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Website-EF93C4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
+<p align="center">
   <a href="mailto:venkadeshpadmapriya@gmail.com">
     📧 venkadeshpadmapriya@gmail.com
   </a>
